@@ -1,0 +1,24 @@
+#### About
+labbuildr-hyperv is currently under developement / Transformation from labbuildr ( classic )
+this mean it Shares the same scripts for creating Infra Servicess and users ( AD, DNS etc.),deploying apps in the VM´s, and some common Parameters
+
+
+#### Requirements
+labbuildr-hyperv requires Windows 8.1 / Server2012R2 Minimum with Hyper-V Role installed o your machine
+Windows 10 is currently tested for compatibility
+
+
+#### Component
+it makes use of the following components   
+* labbuildr-scripts, common deployment scripts for in Guest
+* labtools, Common Tools/function used by labbuildr for Downloads, zip Management etc.
+* labbuildr-hyperv, the master Script with spoecific functions for hyper-v
+
+
+i created a small installer script that can be downloaded from the gist [bottkars/install-labbuildrhyperv.ps1 ](https://gist.github.com/bottkars/ab8e8665ae7c3a6e3c36)   
+it installs all 3 components in the installpath
+
+simply run 
+````Powershell
+.\install-labbuildrhyperv.ps1 
+````
