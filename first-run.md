@@ -7,11 +7,11 @@ the XML description contains basig stuff like Network, AD Info, Switches, Gatewa
 the XML file is comtaible with labbuildr  for VMware and allows for interop between both.  
 
 start your first run by clicking on the labbuildr-hyperv Icon on your Desktop
-![desktop](https://github.com/bottkars/training/blob/master/blob/desktop.png).
+![desktop](https://github.com/bottkars/training/blob/master/blob/desktop.png).   
 this open a labbuildr session with runAs admin privileges required for hyper-v 
 the first Thing we now Need to do is configure a Switch
 
-![vm-switch](https://github.com/bottkars/training/blob/master/blob/vm-switch.png).
+
 ####Switch 
 in labbuildr i used the VMware vmnet to declare my Networking Information. i could create any unused vnet and adress it by it´s number.
 in hyper-v, you are free to create any Network with differnt names and means by creating a new-vmswitch  
@@ -44,5 +44,4 @@ vmnet8 :
 
 ````
 
-vmnet2hvswitch. 
-check valid Inputs. 
+![vm-switch](https://github.com/bottkars/training/blob/master/blob/vm-switch.png).   
