@@ -4,8 +4,8 @@ this mean it Shares the same scripts for creating Infra Servicess and users ( AD
 
 
 #### Requirements
-labbuildr-hyperv requires Windows 8.1 / Server2012R2 Minimum with Hyper-V Role installed o your machine
-Windows 10 is currently tested for compatibility
+* Windows 8.1 / Server2012R2 Minimum with Hyper-V Role installed or your machine Windows 10 is currently tested for compatibility
+* a sysprepped source vhdx with Windows Server 2012R2 or Server2016 [see more in sysprepping masters]
 
 
 #### Components
@@ -31,5 +31,3 @@ simply run
 .\install-labbuildrhyperv.ps1 
 ````
 you can select a different install Location with _-Installpath C:\labbuildr-hyperv_
-
-After Installation is finished, open powershell as Administrator and run
