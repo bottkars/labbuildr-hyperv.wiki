@@ -22,3 +22,4 @@ simply run
 ````Powershell
 .\install-labbuildrhyperv.ps1 
 ````
+you can select a different install Location with _-Installpath C:\labbuildr-hyperv_
