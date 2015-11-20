@@ -8,7 +8,7 @@ labbuildr-hyperv requires Windows 8.1 / Server2012R2 Minimum with Hyper-V Role i
 Windows 10 is currently tested for compatibility
 
 
-#### Component
+#### Components
 it makes use of the following components   
 * labbuildr-scripts, common deployment scripts for in Guest
 * labtools, Common Tools/function used by labbuildr for Downloads, zip Management etc.
@@ -18,8 +18,14 @@ it makes use of the following components
 i created a small installer script that can be downloaded from the gist [bottkars/install-labbuildrhyperv.ps1 ](https://gist.github.com/bottkars/ab8e8665ae7c3a6e3c36)   
 it installs all 3 components in the installpath
 
+expand the file and righr click "run with powershell"
+
+![run-with](https://github.com/bottkars/training/blob/master/blob/run-with.png).
+
 simply run 
 ````Powershell
 .\install-labbuildrhyperv.ps1 
 ````
 you can select a different install Location with _-Installpath C:\labbuildr-hyperv_
+
+After Installation is finished, open powershell as Administrator and run
