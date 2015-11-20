@@ -18,10 +18,14 @@ it makes use of the following components
 i created a small installer script that can be downloaded from the gist [bottkars/install-labbuildrhyperv.ps1 ](https://gist.github.com/bottkars/ab8e8665ae7c3a6e3c36)   
 it installs all 3 components in the installpath
 
-expand the file and righr click "run with powershell"
+expand the file and righr click "run with powershell"  
 
-![run-with](https://github.com/bottkars/training/blob/master/blob/run-with.png).
 
+
+when finished, there is a new Icon on your Desktop for labbuildr-hyperv 
+![desktop](https://github.com/bottkars/training/blob/master/blob/desktop.png).
+
+If you want to select a differnt install location, you Need to run the installer from a Powershell Session
 simply run 
 ````Powershell
 .\install-labbuildrhyperv.ps1 
